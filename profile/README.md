@@ -4,6 +4,8 @@ This organization contains open-source repositories used as controlled test fixt
 
 The repositories are grouped by the type and scale of ingestion they are intended to exercise.
 
+Original pipelines of each repo are conserved because they can be useful
+
 ## General ingestion fixtures
 
 These repositories are useful for baseline ingestion, source indexing, framework detection, and comparing small projects with larger application graphs.
